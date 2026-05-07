@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="bank_transactions_sem.vcxproj" Id="7cf36fcb-51fd-4fdd-b648-b92da35afab3" />
+</Solution>
